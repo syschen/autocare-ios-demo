@@ -16,3 +16,10 @@ targets:
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         TARGETED_DEVICE_FAMILY: "1"
         SWIFT_VERSION: "5.0"
+  AutoCareDemoUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: AutoCareDemoUITests
+    dependencies:
+      - target: AutoCareDemo
